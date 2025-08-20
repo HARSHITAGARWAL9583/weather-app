@@ -1,0 +1,227 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Merriweather Sans', sans-serif;
+}
+
+/* Wrapper Styles */
+.wrapper {
+    text-align: center;
+    margin: 0 auto;
+    padding: 20px;
+    max-width: 600px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Tab Container */
+.tab-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.tab {
+    font-size: 1.2rem;
+    padding: 10px 30px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.tab:hover {
+    background-color: #ddd;
+}
+
+.current-tab {
+    background-color: #4caf50;
+    color: white;
+    font-weight: bold;
+}
+
+/* Weather Container */
+.weather-container {
+    position: relative;
+}
+
+/* Grant Location Container */
+.grant-location.container {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.grant-location.container.active {
+    display: flex;
+}
+
+.grant-location.container img {
+    margin-bottom: 20px;
+}
+
+.grant-location.container p {
+    margin-bottom: 10px;
+}
+
+.grant-location.container .btn {
+    background-color: #4caf50;
+    color: white;
+    padding: 10px 30px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.grant-location.container .btn:hover {
+    background-color: #45a049;
+}
+
+/* Loading Screen */
+.loading-container {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.loading-container.active {
+    display: flex;
+}
+
+.loading-container img {
+    margin-bottom: 20px;
+}
+
+/* Search Form */
+.form-container {
+    display: none;
+    margin-bottom: 30px;
+}
+
+.form-container.active {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.form-container input {
+    width: 200px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.form-container button {
+    background-color: #4caf50;
+    border: none;
+    border-radius: 50%;
+    padding: 12px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.form-container button img {
+    width: 20px;
+    height: 20px;
+}
+
+/* User Info Container */
+.user-info-container {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.user-info-container.active {
+    display: flex;
+}
+
+.user-info-container .name {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.user-info-container .name p {
+    font-size: 1.5rem;
+    margin-right: 10px;
+}
+
+.user-info-container .name img {
+    width: 30px;
+    height: 30px;
+}
+
+.user-info-container p[data-weatherdesc] {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.user-info-container img[data-weathericon] {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 20px;
+}
+
+.user-info-container p[data-temp] {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.parameter-conatainer {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.parameter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: #f4f4f4;
+    padding: 20px;
+    border-radius: 10px;
+    width: 30%;
+}
+
+.parameter img {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 10px;
+}
+
+.parameter p {
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+.parameter p[data-windspeed],
+.parameter p[data-humidity],
+.parameter p[data-cloudiness] {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .parameter-conatainer {
+        flex-direction: column;
+    }
+
+    .parameter {
+        width: 80%;
+        margin: 10px auto;
+    }
+}
